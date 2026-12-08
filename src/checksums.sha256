@@ -3,18 +3,18 @@
 # ---------------------------------------------------------------------------
 98a9cb6a0e27a6950cdf4b26dcac48f2be2d936d5224a502f066cf3d4cf19b92  php-8.0.30.tar.bz2
 98e0a08a0fae37d08dfcca2f5ff6664863097dde4b1d360af2acc8c3542f2a0f  php-8.1.34.tar.bz2
-0f43efd1ac24d4f90002c8d4d570bf4c4d59fa14313bf270aae8cf04d9dfdef3  php-8.2.35.tar.bz2
-46f4b45e3688ed2b1819015a7b532c15b51cc055bdd3b13fd00ddfeebeedcd5f  php-8.3.36.tar.bz2
-b2530a877c722f4b08c9e174a30cb08bac2b7e1903ee6e9e315f0aa9f5f82c24  php-8.4.27.tar.bz2
-ffb60edc437ced63b5137e4984db379a8111c50049c711510d8b958277efc1a8  php-8.5.12.tar.bz2
+f4306b4ada602637ef35df2e0f4aa059d559952bc87926ed746fad2b0a777b72  php-8.2.36.tar.bz2
+7837b43cd4e18db5deac21ee6f00866e4779a705f2e54faea83c8a6cf56fd1d8  php-8.3.37.tar.bz2
+b23aa1be5b74629ad624fd01365c0e4df6d8878473983f337349433ef349c1f7  php-8.4.28.tar.bz2
+47d50c36016784a4a71f019cd7bfa29c31e4be0de22d3fa06095b280a6299e2f  php-8.5.13.tar.bz2
 
 # ---------------------------------------------------------------------------
 # nginx 与其编译依赖
 # ---------------------------------------------------------------------------
-6c20565aa2325cb82216ae804f4a4ff1875179014759a381c42ddc8e11c4906d  nginx-1.30.5.tar.gz
-603f5602e2eef00d77fbd429d34dcd5822bb301757a1bc9cdb24c670f1eb859a  openssl-3.5.9.tar.gz
+f867314ada32e717b949930859656c48a72dc6657aec598db58af2f98a40e1c1  nginx-1.30.8.tar.gz
+809c73022dfbda5dc7c6c6908cb838d59cbbace61c02f4e6b5cbf0b3c456ca03  openssl-3.5.10.tar.gz
 4dae6fdcd2bb0bb6c37b5f97c33c2be954da743985369cddac3546e3218bffb8  pcre-8.45.tar.bz2
-e05cb1388eaca3830aded4ccf20044b6e1ac1a61411dcca11b0437c4285c8bc2  nghttp2-1.70.0.tar.xz
+c0f55121d88650e4b9227aec28cebaf664d2417ca60fe70be0f8d38829f52116  nghttp2-1.71.0.tar.xz
 
 # ---------------------------------------------------------------------------
 # nginx 第三方模块
@@ -51,29 +51,29 @@ ecc80b91bfb4f795b8a80acfa69e1778288ef60649ddd87f30a9c4a57ac5da79  lua-resty-dns-
 # ---------------------------------------------------------------------------
 e0d1a98ae5188c6a4efed74c74ff28115d4b791bc9d591a78e14d20aded67344  mysql-8.0.46.tar.gz
 0fcdb2e88b5bb151118420745070a34621463dd85a50e1eacd7c3aa1b9d1f4a2  mysql-8.0.46-linux-glibc2.28-x86_64.tar.xz
-eb3051164d625dd346a8203f76e0d5d5d9aec51dbe9d51788e39ec6b3f1394c2  mysql-8.4.11.tar.gz
-94e204cc94dede3746d2773fa5818f28f555cd8368c75ca0612eac124e6f3e58  mysql-8.4.11-linux-glibc2.28-x86_64.tar.xz
+f6ddc7f7fb6462bab8b533b13c06af3fff57fa9ca12259b81ab13cd9930b9d58  mysql-8.4.13.tar.gz
+e32f82598aef1384d2bbb8e57a1c684f9b7734409ae8028b363fb913e56b8e92  mysql-8.4.13-linux-glibc2.28-x86_64.tar.xz
 49cda0de886b021df1c2e3e382164ca3c61e93e7e5c4ee90849e13862e30dd7f  mysql-8.0.46-linux-glibc2.28-aarch64.tar.xz
-04b2f9791d314167a9eb83abcb476f45a7cd9e4aa88fa7a638cba40d1bc2a109  mysql-8.4.11-linux-glibc2.28-aarch64.tar.xz
+6531bb50f64c986a2abdab6b647cbd553e8740b3e5d3867f5415e33568879fc9  mysql-8.4.13-linux-glibc2.28-aarch64.tar.xz
 
 # ---------------------------------------------------------------------------
 # MariaDB（源码 + 通用二进制）
 # ---------------------------------------------------------------------------
-b8e543ee69d380fb1cfd563226f49e0fe96e4d67e7b7a9045ee514a168ed2066  mariadb-10.11.19.tar.gz
-7efb257927f31f4422f496246b32590d0b7617f3d9dd900e575de761b302d919  mariadb-10.11.19-linux-systemd-x86_64.tar.gz
-1bb254b106d0a7ca871cfa18fa6e18d4b80a7430f9ec9d1571ec4271a13def96  mariadb-11.4.13.tar.gz
-3cebf63914df3154b7cb6d548337eb2be42c773aeb641110446b72e2746cfed7  mariadb-11.4.13-linux-systemd-x86_64.tar.gz
-2e015b7e91004142eda8b3a20d3ceb875cf2ae55e72603e7222cd497d4e56fc6  mariadb-11.8.9.tar.gz
-32f8871a2aa38b36aa418b7f4abc6fc0c6ef1ba5a45798cacb2afa52c8a6113b  mariadb-11.8.9-linux-systemd-x86_64.tar.gz
-e99d739fd4a55f9a11dea7bd2287a262673e287550af3071c8469dd2bec0c163  mariadb-12.3.3.tar.gz
-a12bf7bce08a896cdd01f174f04b4ce1d5da43ec250a5e7fceb9972119514329  mariadb-12.3.3-linux-systemd-x86_64.tar.gz
+ac5c003f725950a4cbf9829bd9b191b73f8ab0f2630d6dbc6292fc5244d3c7cb  mariadb-10.11.20.tar.gz
+3e28539f79de3ca9df72f4a4b93f9092eb4f05a9648391ddf37c44fb4ed84727  mariadb-10.11.20-linux-systemd-x86_64.tar.gz
+5295025835da449871518606f50c1134047df978e43939e4553737dd078e1261  mariadb-11.4.14.tar.gz
+6fa13ea11d07a53ae4795c8c3736dc5aa99c2ef22ece754cff07363dc1faba0d  mariadb-11.4.14-linux-systemd-x86_64.tar.gz
+77d62a86477d5b836da960f5228eb4e13458692ab775f2ad95d55fd4a4d3b117  mariadb-11.8.10.tar.gz
+15ca40274597af84fa8f89f8248b37740c5a712c003df80b4c7b32a4486e2027  mariadb-11.8.10-linux-systemd-x86_64.tar.gz
+75aae4d48df905734e24a85b955bbcdc43f4b122b450bc4ad2bc92f5d1ac578d  mariadb-12.3.4.tar.gz
+26868ab54e3fffa822ffe433537e9c6dde0bdaa45f45a83ef43bd72e29b58baa  mariadb-12.3.4-linux-systemd-x86_64.tar.gz
 fc9f85fc030e233142908241af7a846e60630aa7388de9a5fafb1f3a26840854  boost_1_77_0.tar.bz2
 cc4b893acf645c9d4b698e9a0f08ca8846aa5d6c68275c14c3e7949c24109454  boost_1_84_0.tar.bz2
 
 # ---------------------------------------------------------------------------
 # Apache（仅 lnmpa / lamp 使用）与 phpMyAdmin
 # ---------------------------------------------------------------------------
-c5e6ebc66e349b87d7fc6916ae7cc2a808ed348003de134cf9e9d89d3e2cc73d  httpd-2.4.69.tar.bz2
+2bc5da5a33c247341de082717d4ebcb5cb49e8b73a05b7fddf7d5d6dc2f8de62  httpd-2.4.71.tar.bz2
 49030d92d2575da735791b496dc322f3ce5cff9494779ba8cc28c7f46c5deb32  apr-1.7.6.tar.bz2
 96de1dd6f6a0476d2d2e7964926d8c1ddc3bb0e210e1b1812d3ba5a454a392e2  apr-util-1.6.5.tar.bz2
 57881348297c4412f86c410547cf76b4d8a236574dd2c6b7d6a2beebe7fc44e3  phpMyAdmin-5.2.3-all-languages.tar.xz
@@ -90,7 +90,7 @@ c5e6ebc66e349b87d7fc6916ae7cc2a808ed348003de134cf9e9d89d3e2cc73d  httpd-2.4.69.t
 # 内存分配器（可选：SelectMalloc=2 用 jemalloc，=3 用 tcmalloc）
 # ---------------------------------------------------------------------------
 200776fac271093e7c2f21edd6d62657ecd2be578d9328633f2a86bfa6ef4f1d  jemalloc-5.4.0.tar.bz2
-d18d919175f9e4d740ace6b52f0f4f91284160c454e91b36ffd6456282a02206  gperftools-2.18.1.tar.gz
+7c8112efa6f7afb51d3ef0f4d5f307f16e8acd670bc63a88abf8260775d3eead  gperftools-2.19.3.tar.gz
 be30d910e67f58d82e753231f1357f326a1a088acf126b21ff77e60aab19b90b  libunwind-1.8.3.tar.gz
 
 # ---------------------------------------------------------------------------
@@ -99,21 +99,21 @@ be30d910e67f58d82e753231f1357f326a1a088acf126b21ff77e60aab19b90b  libunwind-1.8.
 # igbinary 必须先于 redis 编译：phpredis 的 --enable-redis-igbinary 要它的头文件。
 # ---------------------------------------------------------------------------
 8bf25d465abc7973d9e2c9a3039a5f8eea635b23bc1477017ff3999ff95836da  igbinary-3.2.16.tgz
-223d0f77eb5a5e73cf5e7a0652dd8fde7ffdcc843e7f30eeb3998283dec847b9  zstd-0.18.0.tgz
+b280d9e9c146586648b0d4c14720220b9e1aaa1a3083a31ab1665784c90601d0  zstd-0.19.1.tgz
 0d5141f634bd1db6c1ddcda053d25ecf2c4fc1c395430d534fd3f8d51dd7f0b5  redis-6.3.0.tgz
 3a3587c0a524c17d0dad9673a160b90cd776e836838474e173b549ed864352ee  imagick-3.8.1.tgz
 ca9c1820810a168786f8048a4c3f8c9e3fd941407ad1553259fb2e30b5f057bf  apcu-5.1.28.tgz
-21dfa1c4a4a09f4d1cb4b154f7defdc91fbabafc8d44a77f8f618b9742c67304  swoole-6.2.3.tgz
+f7693b21db9a92dd8144e0e29a4872bd4544b3080b38e0c7381afde32354982f  swoole-6.3.0.tgz
 b3f0640eacdeb9046c6c86a1546d7fb8a4e9f219e5d9a36a287e59b2dd8208e5  memcache-8.2.tgz
 c163434eb0da97c8f45c7ad41d979d381f8b81c49402b1b90b063987fb37972e  memcached-3.4.0.tgz
 
 # ---------------------------------------------------------------------------
 # 缓存与其他服务
 # ---------------------------------------------------------------------------
-b9ffee226b5eecdba98a679260dad764b2a4ebd90dce4ad5ac9e9f3eef9c02b3  redis-8.10.2.tar.gz
-d362c64e6d8d5287153501eabf7c85b4a761432fbf53f5d7b085d0bb1653c1dd  memcached-1.6.45.tar.gz
+cc8664f360d88e96d1a8ab49c389becf212a8701d0333d3d39feea4f0f8ca8b6  redis-8.12.1.tar.gz
+a2a91689bfef6b773d7c7d4ddeaf9ceaf6b765e496fe62126db04c5251d0c33e  memcached-1.6.46.tar.gz
 e22c0bb032fde08f53de9ffbc5a128233041d9f33b5de022c0978a2149885f82  libmemcached-1.0.18.tar.gz
-940e349f0ef394e658fd57400b83d1d7a81b954f6e7bdbfbfad31b2718c10add  ImageMagick-7.1.2-32.tar.gz
+197726f9d5834a74efcf31846edcada92ff9a939045916c1a2b267d5830fadb0  ImageMagick-7.1.2-37.tar.gz
 # ionCube 当前未接入安装流程。重新启用前需分别补齐并校验各架构文件，
 # x86-64 的哈希不能用于 x86、armv7l 或 aarch64。
 c2bef41f9635c3a87efd65f089c16ca5df9fd02db199d9fdcf12b206b93d41a6  pure-ftpd-1.0.54.tar.bz2

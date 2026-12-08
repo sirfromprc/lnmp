@@ -5,9 +5,9 @@
 
 # 菜单显示文本。下标 0-based，菜单编号 1-based，二者相差 1。
 # 数组长度不匹配时立即停止，避免菜单显示空版本。
-DB_Info=('MySQL 8.0.46' 'MySQL 8.4.11 LTS' 'MariaDB 10.11.19' 'MariaDB 11.4.13 LTS' 'MariaDB 11.8.9 LTS' 'MariaDB 12.3.3 LTS')
-PHP_Info=('PHP 8.0.30' 'PHP 8.1.34' 'PHP 8.2.35' 'PHP 8.3.36' 'PHP 8.4.27' 'PHP 8.5.12')
-Apache_Info=('Apache 2.4.69')
+DB_Info=('MySQL 8.0.46' 'MySQL 8.4.13 LTS' 'MariaDB 10.11.20' 'MariaDB 11.4.14 LTS' 'MariaDB 11.8.10 LTS' 'MariaDB 12.3.4 LTS')
+PHP_Info=('PHP 8.0.30' 'PHP 8.1.34' 'PHP 8.2.36' 'PHP 8.3.37' 'PHP 8.4.28' 'PHP 8.5.13')
+Apache_Info=('Apache 2.4.71')
 
 DB_Count=6
 PHP_Count=6
@@ -27,25 +27,25 @@ Set_DB_Profile()
 
     case "$1" in
     # DB_Bin_Archs 仅列出上游提供且可验证完整性的通用二进制架构，其他架构
-    # 或系统 glibc 低于 DB_Bin_Glibc 时使用源码编译。MySQL 8.4.11 起只提供 glibc 2.28 包。
+    # 或系统 glibc 低于 DB_Bin_Glibc 时使用源码编译。MySQL 8.4.13 起只提供 glibc 2.28 包。
     1)  DB_Kind='mysql'   DB_Branch='8.0'   DB_Ver='mysql-8.0.46'
         DB_Bin_Archs='x86_64 aarch64'
         DB_Bin_Default='auto' DB_Bin_Glibc='2.28' DB_Needs_Boost='y' DB_Boost_Mode='auto'
         DB_Min_Mem_MB=1024 DB_Note=' (EOL 2026-04)' ;;
-    2)  DB_Kind='mysql'   DB_Branch='8.4'   DB_Ver='mysql-8.4.11'
+    2)  DB_Kind='mysql'   DB_Branch='8.4'   DB_Ver='mysql-8.4.13'
         DB_Bin_Archs='x86_64 aarch64'
         DB_Bin_Default='auto' DB_Bin_Glibc='2.28' DB_Needs_Boost='y' DB_Boost_Mode='auto'
         DB_Min_Mem_MB=1024 ;;
-    3)  DB_Kind='mariadb' DB_Branch='10.11' DB_Ver='mariadb-10.11.19'
+    3)  DB_Kind='mariadb' DB_Branch='10.11' DB_Ver='mariadb-10.11.20'
         DB_Bin_Archs='x86_64'
         DB_Bin_Default='auto' DB_Min_Mem_MB=1024 ;;
-    4)  DB_Kind='mariadb' DB_Branch='11.4'  DB_Ver='mariadb-11.4.13'
+    4)  DB_Kind='mariadb' DB_Branch='11.4'  DB_Ver='mariadb-11.4.14'
         DB_Bin_Archs='x86_64'
         DB_Bin_Default='auto' DB_Min_Mem_MB=1024 ;;
-    5)  DB_Kind='mariadb' DB_Branch='11.8'  DB_Ver='mariadb-11.8.9'
+    5)  DB_Kind='mariadb' DB_Branch='11.8'  DB_Ver='mariadb-11.8.10'
         DB_Bin_Archs='x86_64'
         DB_Bin_Default='auto' DB_Min_Mem_MB=1024 ;;
-    6)  DB_Kind='mariadb' DB_Branch='12.3'  DB_Ver='mariadb-12.3.3'
+    6)  DB_Kind='mariadb' DB_Branch='12.3'  DB_Ver='mariadb-12.3.4'
         DB_Bin_Archs='x86_64'
         DB_Bin_Default='auto' DB_Min_Mem_MB=1024 ;;
     0)  DB_Kind='none' ;;
@@ -82,7 +82,7 @@ Set_DB_Profile()
 # Set_PHP_Profile <编号>
 # 产出：
 #   PHP_Branch          主版本号（如 8.3），用于拼接路径与配置文件名
-#   Php_Ver             完整版本标识（如 php-8.3.36）
+#   Php_Ver             完整版本标识（如 php-8.3.37）
 #   MPHP_Path           多版本 PHP 安装路径
 #   PHP_Apache_Module   Apache 模块文件名（libphp5.so / libphp7.so / libphp.so）
 #   Enable_PHP_Config   conf/ 下对应的 enable-php 配置文件名
@@ -101,11 +101,11 @@ Set_PHP_Profile()
         printf -v PHP_Note ' (EOL ，未获修复)' ;;
     2)  PHP_Branch='8.1' Php_Ver='php-8.1.34'
         printf -v PHP_Note ' (EOL ，未获修复)' ;;
-    3)  PHP_Branch='8.2' Php_Ver='php-8.2.35'
+    3)  PHP_Branch='8.2' Php_Ver='php-8.2.36'
         PHP_Note=' (EOL 2026-12)' ;;
-    4)  PHP_Branch='8.3' Php_Ver='php-8.3.36' ;;
-    5)  PHP_Branch='8.4' Php_Ver='php-8.4.27' ;;
-    6)  PHP_Branch='8.5' Php_Ver='php-8.5.12' ;;
+    4)  PHP_Branch='8.3' Php_Ver='php-8.3.37' ;;
+    5)  PHP_Branch='8.4' Php_Ver='php-8.4.28' ;;
+    6)  PHP_Branch='8.5' Php_Ver='php-8.5.13' ;;
     *)  Legacy_Selection_Hint PHP "$1"
         return 1 ;;
     esac
@@ -156,7 +156,7 @@ Set_Apache_Profile()
     Apache_Branch='' Apache_Ver=''
 
     case "$1" in
-    1) Apache_Branch='2.4' Apache_Ver='httpd-2.4.69' ;;
+    1) Apache_Branch='2.4' Apache_Ver='httpd-2.4.71' ;;
     *) return 1 ;;
     esac
 

@@ -46,11 +46,11 @@ expect_db()
 }
 
 expect_db 1 mysql   mysql-8.0.46     8.0                  /usr/local/mysql
-expect_db 2 mysql   mysql-8.4.11      8.4                  /usr/local/mysql
-expect_db 3 mariadb mariadb-10.11.19 10.11                /usr/local/mariadb
-expect_db 4 mariadb mariadb-11.4.13  11.4                 /usr/local/mariadb
-expect_db 5 mariadb mariadb-11.8.9   11.8                 /usr/local/mariadb
-expect_db 6 mariadb mariadb-12.3.3   12.3                 /usr/local/mariadb
+expect_db 2 mysql   mysql-8.4.13      8.4                  /usr/local/mysql
+expect_db 3 mariadb mariadb-10.11.20 10.11                /usr/local/mariadb
+expect_db 4 mariadb mariadb-11.4.14  11.4                 /usr/local/mariadb
+expect_db 5 mariadb mariadb-11.8.10   11.8                 /usr/local/mariadb
+expect_db 6 mariadb mariadb-12.3.4   12.3                 /usr/local/mariadb
 
 Set_DB_Profile 0
 check "db0.kind" "none" "${DB_Kind}"
@@ -72,10 +72,10 @@ expect_php()
 
 expect_php 1 8.0 php-8.0.30 libphp.so
 expect_php 2 8.1 php-8.1.34 libphp.so
-expect_php 3 8.2 php-8.2.35 libphp.so
-expect_php 4 8.3 php-8.3.36 libphp.so
-expect_php 5 8.4 php-8.4.27 libphp.so
-expect_php 6 8.5 php-8.5.12  libphp.so
+expect_php 3 8.2 php-8.2.36 libphp.so
+expect_php 4 8.3 php-8.3.37 libphp.so
+expect_php 5 8.4 php-8.4.28 libphp.so
+expect_php 6 8.5 php-8.5.13  libphp.so
 
 # 已停止支持与临近停止支持的分支须在菜单标注
 for pair in '1: (EOL ，未获修复)' '2: (EOL ，未获修复)' '3: (EOL 2026-12)' '4:' '5:' '6:'; do
@@ -118,7 +118,7 @@ echo
 echo "=== Apache 映射 ==="
 if Set_Apache_Profile 1; then
     check "apache1.branch"  "2.4"              "${Apache_Branch}"
-    check "apache1.ver"     "httpd-2.4.69"     "${Apache_Ver}"
+    check "apache1.ver"     "httpd-2.4.71"     "${Apache_Ver}"
 else
     echo "FAIL Set_Apache_Profile 1 返回非零"; fail=1
 fi
